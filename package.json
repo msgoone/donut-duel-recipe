@@ -1,0 +1,1 @@
+{"description":"Donut Duel entry: brown-butter brioche donuts with salted honey glaze, one recipe under 1000 characters.","engines":{"node":">=22"},"license":"MIT","name":"donut-duel-brown-butter-brioche","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
